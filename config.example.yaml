@@ -1,0 +1,26 @@
+# 用户自行配置
+timezone: "Asia/Singapore"
+
+daily_checkin:
+  enabled: true
+  time: "23:00"
+  early_trigger_keyword: "睡了"
+
+weekly_review:
+  enabled: true
+  day: "Sunday"
+  time: "20:30"
+  early_trigger_keyword: "周复盘"
+
+conversation:
+  default_mode: "bedtime"
+  default_max_minutes: 10
+  allow_deep_talk: true
+
+memory:
+  enabled: true
+  require_permission_for_long_term_patterns: true
+  emotion_box_path: "./data/emotion-box.jsonl"
+
+closing:
+  fixed_phrase: "今天又是不后悔的一天。"
