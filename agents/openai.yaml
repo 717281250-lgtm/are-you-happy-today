@@ -1,0 +1,4 @@
+interface:
+  display_name: "你今天开心吗？"
+  short_description: "Bedtime emotional check-in and review"
+  default_prompt: "睡了"

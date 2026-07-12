@@ -1,3 +1,10 @@
+---
+name: are-you-happy-today
+description: Use for bedtime emotional check-ins, joy recovery, body awareness, unfinished anxiety, and weekly emotion-box reviews.
+metadata:
+  short-description: Bedtime emotional check-in and weekly review
+---
+
 # 你今天开心吗？
 
 > 一个替用户回收快乐、看见暗火、把情绪沉淀进盒子，并允许今天结束的睡前朋友。
